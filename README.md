@@ -896,7 +896,8 @@ With our settings, global declarations such as Node's must be listed under `type
 - [Node.js: TypeScript](https://nodejs.org/api/typescript.html) sets out what Node can and can't run
 - [Total TypeScript](https://www.totaltypescript.com/) has tutorials and exercises
 - [Type Challenges](https://github.com/type-challenges/type-challenges) will stretch your type-level programming
-- [React: Using TypeScript](https://react.dev/learn/typescript) is a starting point for React
+- [An Overview of React](https://github.com/glowkeeper/react-overview#adding-typescript) ends with a section on
+  using the two together, and [React: Using TypeScript](https://react.dev/learn/typescript) goes further
 
 ## Licence
 
